@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guitar Routine</title>
+  <script>
+    const path = window.location.pathname;
+    const base = '/guitar-routine';
+    const rest = path.slice(base.length) || '/';
+    window.location.replace(base + '/?p=' + encodeURIComponent(rest.slice(1)));
+  </script>
+</head>
+<body></body>
+</html>
