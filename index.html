@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/guitar-routine/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guitar Routine</title>
+    <script>
+      // GitHub Pages SPA routing fix
+      const p = new URLSearchParams(window.location.search).get('p');
+      if (p) history.replaceState(null, '', '/guitar-routine/' + p);
+    </script>
+    <script type="module" crossorigin src="/guitar-routine/assets/index-DSILsqTU.js"></script>
+    <link rel="stylesheet" crossorigin href="/guitar-routine/assets/index-CvD9mziL.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
